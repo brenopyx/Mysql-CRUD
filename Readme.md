@@ -1,6 +1,6 @@
 # MySQL CRUD
 
-🇧🇷 [Português](#português) | 🇺🇸 [English](#english)
+<img src="https://flagcdn.com/24x18/br.png" height="12" valign="middle"> [Português](#português) | <img src="https://flagcdn.com/24x18/gb.png" height="12" valign="middle"> [English](#english)
 
 ## Português
 
